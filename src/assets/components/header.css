@@ -1,0 +1,10 @@
+.container2{
+max-width: 1300px;
+margin: auto;
+padding-left: 25px;
+padding-right: 25px;
+height: 90vh;
+}
+.header{
+    background: radial-gradient(#fff,#ffd6d6);
+}
